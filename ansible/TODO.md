@@ -32,6 +32,7 @@ Access
 
 - [ ] No working credentials:
   - `immich`: root has no `authorized_keys` (only `pct enter 110` on phoxmox)
+  - `partsdb`: root has no `authorized_keys` (only `pct enter 111` on phoxmox)
   - `homeassistant`, `smsgw`, `smallkiosk`, `phoxmox-idrac`, `kunigunde-idrac`:
     reject the `rr`, `sec` and `rr1` keys
 - [ ] `amateur-radio` (kunigunde VM 114): address unknown, it is on VLAN 69
